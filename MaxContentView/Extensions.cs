@@ -4,14 +4,17 @@ using System.Linq;
 using System.Reflection;
 using System.Windows;
 using System.Windows.Media;
+using System.Windows.Markup;
 
-namespace MinimalisticView
+namespace MaxContentView
 {
 	public static class Extensions
 	{
 		public static T LoadResourceValue<T>(string xamlName)
 		{
-			return (T)((object)Application.LoadComponent(new Uri(Assembly.GetExecutingAssembly().GetName().Name + ";component/" + xamlName, UriKind.Relative)));
+			var uri = new Uri(Assembly.GetExecutingAssembly().GetName().Name + ";component/" + xamlName, UriKind.Relative);
+			var streamInfo = Application.GetResourceStream(uri);
+			return (T)XamlReader.Load(streamInfo.Stream);
 		}
 
 		public static DependencyObject GetVisualOrLogicalParent(this DependencyObject sourceElement)

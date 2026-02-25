@@ -5,9 +5,9 @@ using Microsoft.VisualStudio.Shell;
 using System.Diagnostics;
 using System.Windows.Interop;
 
-namespace MinimalisticView
+namespace MaxContentView
 {
-	public sealed partial class MinimalisticView : AsyncPackage
+ public sealed partial class MaxContentView : AsyncPackage
 	{
 		public class NonClientMouseTracker
 		{

@@ -15,16 +15,16 @@ using System.Windows.Threading;
 using System.Threading;
 using Task = System.Threading.Tasks.Task;
 
-namespace MinimalisticView
+namespace MaxContentView
 {
-	[PackageRegistration(UseManagedResourcesOnly = true, AllowsBackgroundLoading = true)]
+   [PackageRegistration(UseManagedResourcesOnly = true, AllowsBackgroundLoading = true)]
 	[InstalledProductRegistration("#110", "#112", "2.2", IconResourceID = 400)] // Info on this package for Help/About
-	[Guid(MinimalisticView.PackageGuidString)]
+	[Guid(MaxContentView.PackageGuidString)]
 	[ProvideAutoLoad(UIContextGuids.NoSolution, PackageAutoLoadFlags.BackgroundLoad)]
 	[ProvideAutoLoad(UIContextGuids.SolutionExists, PackageAutoLoadFlags.BackgroundLoad)]
 	// todo: ensure that it correctly handles localized "Environment" category
-	[ProvideOptionPage(typeof(OptionPage), "Environment", "MinimalisticView", 0, 0, true, new[] { "MinimalisticView", "menu", "tab", "title", "hide" })]
-	public sealed partial class MinimalisticView : AsyncPackage
+    [ProvideOptionPage(typeof(OptionPage), "Environment", "MaxContentView", 0, 0, true, new[] { "MaxContentView", "menu", "tab", "title", "hide" })]
+	public sealed partial class MaxContentView : AsyncPackage
 	{
 		public const string PackageGuidString = "a06e17e0-8f3f-4625-ac80-b80e2b4a0699";
 
@@ -209,9 +209,9 @@ namespace MinimalisticView
 		}
 
 		/// <summary>
-		/// Initializes a new instance of the <see cref="MinimalisticView"/> class.
+     /// Initializes a new instance of the <see cref="MaxContentView"/> class.
 		/// </summary>
-		public MinimalisticView()
+       public MaxContentView()
 		{
 			// Inside this method you can place any initialization code that does not require
 			// any Visual Studio service because at this point the package object is created but

@@ -2,7 +2,7 @@
 using Microsoft.VisualStudio.Shell;
 using System.ComponentModel;
 
-namespace MinimalisticView
+namespace MaxContentView
 {
 	public class OptionPage : DialogPage, INotifyPropertyChanged
 	{

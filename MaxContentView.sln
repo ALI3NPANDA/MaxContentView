@@ -1,9 +1,9 @@
-﻿
+
 Microsoft Visual Studio Solution File, Format Version 12.00
 # Visual Studio 15
 VisualStudioVersion = 15.0.26430.13
 MinimumVisualStudioVersion = 10.0.40219.1
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "MinimalisticView", "MinimalisticView\MinimalisticView.csproj", "{E5165602-DA47-4B0E-B95C-3161384E8D60}"
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "MaxContentView", "MaxContentView\MaxContentView.csproj", "{E5165602-DA47-4B0E-B95C-3161384E8D60}"
 EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
@@ -20,3 +20,4 @@ Global
 		HideSolutionNode = FALSE
 	EndGlobalSection
 EndGlobal
+
