@@ -26,7 +26,7 @@ namespace MaxContentView
 
 		bool _titleBarAutoHide = true;
 		[DisplayName("Hide title and menu bars")]
-		[Description("You can access menu bar using hotkeys such as Alt or Ctrl-Q")]
+		[Description("You can access menu bar using hotkey: Alt")]
 		public bool TitleBarAutoHide
 		{
 			get {
